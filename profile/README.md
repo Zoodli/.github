@@ -1,8 +1,8 @@
-# Zoodli | زودلي
+# Zodli | زودلي
 
 A collaborative platform that helps groups organize restaurant orders together.
 
-Instead of chaotic conversations and mistaken orders, Zoodli allows people to create a shared session, add items to a group order, handle shared dishes, and calculate exactly what each person owes.
+Instead of chaotic conversations and mistaken orders, Zodli allows people to create a shared session, add items to a group order, handle shared dishes, and calculate exactly what each person owes.
 
 The goal is to make group ordering simple, transparent, and enjoyable.
 
@@ -10,7 +10,7 @@ The goal is to make group ordering simple, transparent, and enjoyable.
 
 ## ✨ Core Ideas
 
-Zoodli focuses on solving the common problems of group ordering:
+Zodli focuses on solving the common problems of group ordering:
 
 - organizing orders for multiple people
 - splitting shared dishes fairly
@@ -23,7 +23,7 @@ The platform is designed to work both **offline (pass-the-phone mode)** and **on
 
 ## 🧩 Projects
 
-### 📱 Zoodli Mobile
+### 📱 Zodli Mobile
 The main mobile application.
 
 Built with:
@@ -41,7 +41,7 @@ This app allows users to:
 
 ## 🌍 Vision
 
-Zoodli aims to simplify group ordering everywhere — from friends ordering takeout together to restaurant tables organizing large group meals.
+Zodli aims to simplify group ordering everywhere — from friends ordering takeout together to restaurant tables organizing large group meals.
 
 Our long-term vision includes:
 - QR-based table sessions in restaurants
@@ -61,4 +61,4 @@ Our long-term vision includes:
 
 ## 📌 Status
 
-Zoodli is currently in early development.
+Zodli is currently in early development.
